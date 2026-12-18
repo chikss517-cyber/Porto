@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#05080b">
+    <meta name="description" content="Kereta-Api case study — a train ticket reservation backend covering schedules, trains, carriages, seats, and purchases.">
+    <meta property="og:title" content="Kereta-Api — Project Case Study | Chiko">
+    <meta property="og:description" content="Project scope, documented features, and technology notes for Kereta-Api.">
+    <meta property="og:type" content="article">
+    <title>Kereta-Api — Project Case Study | Chiko</title>
+    <link rel="icon" type="image/svg+xml" href="../image/favicon.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+    <link rel="stylesheet" href="../src/output.css">
+    <link rel="stylesheet" href="../src/portfolio.css">
+    <script src="../dist/js/script.js" defer></script>
+  </head>
+  <body class="no-js">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page-loader" id="page-loader" aria-hidden="true"><span class="loader-wordmark">CHIKO<span>.</span></span><span class="loader-caption">INITIALIZING DIGITAL EXPERIENCE</span><span class="loader-track"><span></span></span></div>
+    <div class="page-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
+    <div class="page-transition" aria-hidden="true"></div>
+    <span class="cursor-dot" aria-hidden="true"></span><span class="cursor-ring" aria-hidden="true"></span>
+    <header class="site-header" id="site-header">
+      <div class="nav-shell">
+        <a class="wordmark" href="../index.html#home" aria-label="Chiko — home">CHIKO<span>.</span></a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span></button>
+        <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation">
+          <a href="../index.html#home">Home</a><a href="../index.html#about">About</a><a href="../index.html#skills">Skills</a><a href="../index.html#projects">Projects</a><a href="../index.html#certificates">Certificates</a><a href="../index.html#contact">Contact</a>
+        </nav>
+        <a class="nav-availability" href="../index.html#contact"><span></span> Open to collaboration</a>
+      </div>
+    </header>
+    <main class="case-main section-shell" id="main">
+      <section class="case-intro" aria-labelledby="case-title">
+        <div class="case-intro-copy">
+          <a class="case-back-link" href="../index.html#projects" data-page-transition><span aria-hidden="true">←</span> All projects</a>
+          <p class="case-kicker">PROJECT 04 / BACKEND SYSTEM</p>
+          <h1 class="case-title" id="case-title">KERETA-<span>API</span></h1>
+          <p class="case-deck">A train ticket reservation system covering train and seat management, travel schedules, and ticket purchases.</p>
+        </div>
+        <div class="case-facts" aria-label="Project facts">
+          <div class="case-fact"><span>PROJECT TYPE</span><strong>Backend system</strong></div>
+          <div class="case-fact"><span>APPLICATION</span><strong>NestJS · TypeScript</strong></div>
+          <div class="case-fact"><span>DATA &amp; AUTH</span><strong>Prisma · JWT</strong></div>
+          <div class="case-fact"><span>PUBLIC DEMO</span><strong>Not provided</strong></div>
+        </div>
+      </section>
+      <figure class="case-art-wrap reveal">
+        <div class="project-art art-rail case-art" role="img" aria-label="Abstract railway route artwork representing Kereta-Api, not a product screenshot">
+          <span class="art-label">RESERVATION ENGINE — 04</span><span class="rail-sun"></span>
+          <div class="rail-mark" aria-hidden="true"><span></span><span></span><b>KA</b><i>06:45</i></div>
+          <span class="art-coordinate">ROUTE / 04 — EASTBOUND</span><span class="art-side-note">A JOURNEY<br>IN EVERY SEAT</span>
+        </div>
+        <figcaption class="case-art-caption"><span>EDITORIAL PROJECT ARTWORK</span><span>No original product screenshot was supplied.</span></figcaption>
+      </figure>
+      <div class="case-content">
+        <nav class="case-content-nav" aria-label="On this page"><span>ON THIS PAGE</span><a href="#overview">Overview</a><a href="#scope">Project scope</a><a href="#implementation">Technology</a><a href="#data">Data scope</a><a href="#api">API &amp; repository</a></nav>
+        <div class="case-sections">
+          <section class="case-section reveal" id="overview">
+            <span class="case-section-kicker">01 / OVERVIEW</span>
+            <h2>Reservation across trains, schedules, and seats.</h2>
+            <p>Kereta-Api is described as a backend ticket reservation system. The project scope includes rail inventory, scheduled journeys, seat selection, and ticket purchasing.</p>
+          </section>
+          <section class="case-section reveal" id="scope">
+            <span class="case-section-kicker">02 / PROBLEM &amp; SOLUTION</span>
+            <h2>Bring the ticketing workflow together.</h2>
+            <p>The existing project notes frame the work around managing the connected information needed for a train ticket purchase.</p>
+            <ul class="case-feature-list">
+              <li>Manage trains, carriages, and seats</li>
+              <li>Manage journey schedules</li>
+              <li>Support customer and staff records</li>
+              <li>Manage purchases and purchase details</li>
+            </ul>
+            <p class="case-disclosure">Features are taken from the existing project notes; no separate requirements document was provided.</p>
+          </section>
+          <section class="case-section reveal" id="implementation">
+            <span class="case-section-kicker">03 / TECHNOLOGY</span>
+            <h2>Backend stack from the project listing.</h2>
+            <p>The documented technology stack names NestJS, TypeScript, Prisma, and JWT. A database engine is not specified in the available project description.</p>
+            <div class="case-tech-list"><span>NestJS</span><span>TypeScript</span><span>Prisma ORM</span><span>JWT</span></div>
+          </section>
+          <section class="case-section reveal" id="data">
+            <span class="case-section-kicker">04 / DATA SCOPE</span>
+            <h2>Core records named in scope.</h2>
+            <p>Customers, staff, trains, carriages, seats, schedules, purchases, and purchase details are named in the project notes. They are not a claim about exact database tables or relationships.</p>
+            <div class="case-data-note"><span aria-hidden="true">↗</span><span>The database engine, Prisma schema, migrations, and authorization rules were not provided.</span></div>
+          </section>
+          <section class="case-section reveal" id="api">
+            <span class="case-section-kicker">05 / API, SCREENSHOTS &amp; REPOSITORY</span>
+            <h2>Implementation details not supplied.</h2>
+            <p>No endpoint names, HTTP methods, original product screenshots, live demo URL, or individual repository URL were present in the portfolio files.</p>
+            <div class="case-data-note"><span aria-hidden="true">↗</span><span>The developer’s <a href="https://github.com/chikss517-cyber" target="_blank" rel="noopener noreferrer">GitHub profile</a> is available; it is not presented as this project’s repository.</span></div>
+          </section>
+          <div class="case-next"><span>BACK TO SELECTED WORK</span><a href="../index.html#projects" data-page-transition>Explore all projects ↗</a></div>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer"><div class="footer-inner"><a class="wordmark" href="../index.html#home">CHIKO<span>.</span></a><p>Thoughtful software. Built with intention.</p><span>© <span id="current-year">2026</span> Muhammad Chiko Kulafaur Rozikin</span></div></footer>
+  </body>
+</html>
